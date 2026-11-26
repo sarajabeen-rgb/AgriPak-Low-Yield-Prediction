@@ -1,0 +1,6 @@
+Check,Result
+Missing values before cleaning,0
+Duplicate rows found,0
+Duplicate rows removed,0
+Rows after cleaning,50000
+Columns after cleaning,10
